@@ -1,6 +1,10 @@
-node_modules
-dist
-dist-electron
+node_modules/
+dist/
+release/
+out/
+*.dmg
+*.zip
+*.asar
 .env
 .DS_Store
-npm-debug.log*
+*.log
